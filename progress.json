@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:44:25.004Z",
+  "generated_at": "2026-12-19T06:44:27.554Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -79,6 +79,43 @@
       "last_pushed_at": "2026-10-24T17:00:36.839Z",
       "language": "python",
       "lines": 18
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-10-27T07:14:49.190Z",
+      "last_pushed_at": "2026-10-27T07:14:49.190Z"
+    },
+    "problem:121": {
+      "kind": "problem",
+      "id": "121",
+      "title": "Vector Element-wise Sum",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/121",
+      "path": "problems/0121-vector-element-wise-sum",
+      "first_solved_at": "2026-10-27T07:19:14.096Z",
+      "last_pushed_at": "2026-10-27T07:19:14.096Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:328": {
+      "kind": "problem",
+      "id": "328",
+      "title": "Vector Norms (L1/L2/L-inf) and the Frobenius Norm",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/328",
+      "path": "problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm",
+      "first_solved_at": "2026-10-27T08:19:10.562Z",
+      "last_pushed_at": "2026-10-27T08:19:10.562Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
