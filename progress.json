@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:44:29.484Z",
+  "generated_at": "2026-12-19T06:47:39.869Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -168,6 +168,41 @@
       "last_pushed_at": "2026-10-28T16:08:01.879Z",
       "language": "python",
       "lines": 14
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-10-30T05:20:24.436Z",
+      "last_pushed_at": "2026-10-30T05:20:24.436Z"
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-10-30T05:21:22.575Z",
+      "last_pushed_at": "2026-10-30T05:21:22.575Z"
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-10-30T05:23:49.645Z",
+      "last_pushed_at": "2026-10-30T05:23:49.645Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
