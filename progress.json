@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:47:43.996Z",
+  "generated_at": "2026-12-19T06:47:45.939Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -229,6 +229,32 @@
       "last_pushed_at": "2026-11-04T19:59:21.226Z",
       "language": "python",
       "lines": 37
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-11-28T14:07:23.598Z",
+      "last_pushed_at": "2026-11-28T14:07:23.598Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-11-28T14:33:27.008Z",
+      "last_pushed_at": "2026-11-28T14:33:27.008Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
