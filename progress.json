@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:47:45.939Z",
+  "generated_at": "2026-12-19T06:47:48.205Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -255,6 +255,110 @@
       "last_pushed_at": "2026-11-28T14:33:27.008Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-11-29T04:20:10.857Z",
+      "last_pushed_at": "2026-11-29T04:20:10.857Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-11-29T04:38:40.858Z",
+      "last_pushed_at": "2026-11-29T04:38:40.858Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:371": {
+      "kind": "problem",
+      "id": "371",
+      "title": "Calculate Number of Parameters in Neural Network",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/371",
+      "path": "problems/0371-calculate-number-of-parameters-in-neural-network",
+      "first_solved_at": "2026-11-29T05:29:50.656Z",
+      "last_pushed_at": "2026-11-29T05:29:50.656Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:1994": {
+      "kind": "problem",
+      "id": "1994",
+      "title": "Run the Digit Network Forward",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1994",
+      "path": "problems/1994-run-the-digit-network-forward",
+      "first_solved_at": "2026-11-29T06:01:32.818Z",
+      "last_pushed_at": "2026-11-29T06:01:32.818Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-11-29T06:04:38.176Z",
+      "last_pushed_at": "2026-11-29T06:04:38.176Z",
+      "language": "python",
+      "lines": 4
+    },
+    "problem:127": {
+      "kind": "problem",
+      "id": "127",
+      "title": "Find Captain Redbeard's Hidden Treasure",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/127",
+      "path": "problems/0127-find-captain-redbeard-s-hidden-treasure",
+      "first_solved_at": "2026-11-29T09:27:20.077Z",
+      "last_pushed_at": "2026-11-29T09:27:20.077Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-11-29T11:06:11.474Z",
+      "last_pushed_at": "2026-11-29T11:06:11.474Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-11-29T11:23:22.469Z",
+      "last_pushed_at": "2026-11-29T11:23:22.469Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
