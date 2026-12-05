@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:47:52.503Z",
+  "generated_at": "2026-12-19T06:47:54.488Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -409,6 +409,54 @@
       "last_pushed_at": "2026-12-03T11:11:00.583Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:118": {
+      "kind": "problem",
+      "id": "118",
+      "title": "Compute the Cross Product of Two 3D Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/118",
+      "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
+      "first_solved_at": "2026-12-05T07:45:17.057Z",
+      "last_pushed_at": "2026-12-05T07:45:17.057Z",
+      "language": "python",
+      "lines": 9
+    },
+    "math:13": {
+      "kind": "math",
+      "id": "13",
+      "title": "Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/13",
+      "path": "math/0013-solving-linear-systems",
+      "first_solved_at": "2026-12-05T10:01:18.310Z",
+      "last_pushed_at": "2026-12-05T10:01:18.310Z"
+    },
+    "math:15": {
+      "kind": "math",
+      "id": "15",
+      "title": "Matrix Decompositions: LU and QR",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/15",
+      "path": "math/0015-matrix-decompositions-lu-and-qr",
+      "first_solved_at": "2026-12-05T10:03:04.647Z",
+      "last_pushed_at": "2026-12-05T10:03:04.647Z"
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-12-05T10:09:15.051Z",
+      "last_pushed_at": "2026-12-05T10:09:15.051Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
