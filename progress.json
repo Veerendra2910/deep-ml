@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:02:47.730Z",
+  "generated_at": "2026-12-19T08:02:50.455Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -802,7 +802,7 @@
       "url": "https://www.deep-ml.com/math-problems/20",
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-19T07:13:45.084Z",
-      "last_pushed_at": "2026-12-19T07:13:45.084Z"
+      "last_pushed_at": "2026-12-19T08:02:50.452Z"
     },
     "math:21": {
       "kind": "math",
@@ -813,7 +813,7 @@
       "url": "https://www.deep-ml.com/math-problems/21",
       "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
       "first_solved_at": "2026-12-19T07:17:17.245Z",
-      "last_pushed_at": "2026-12-19T07:17:17.245Z"
+      "last_pushed_at": "2026-12-19T08:02:50.452Z"
     },
     "math:22": {
       "kind": "math",
@@ -824,7 +824,7 @@
       "url": "https://www.deep-ml.com/math-problems/22",
       "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
       "first_solved_at": "2026-12-19T07:18:47.965Z",
-      "last_pushed_at": "2026-12-19T07:18:47.965Z"
+      "last_pushed_at": "2026-12-19T08:02:50.452Z"
     },
     "math:4": {
       "kind": "math",
@@ -835,7 +835,7 @@
       "url": "https://www.deep-ml.com/math-problems/4",
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-19T07:26:14.786Z",
-      "last_pushed_at": "2026-12-19T07:26:14.786Z"
+      "last_pushed_at": "2026-12-19T08:02:50.452Z"
     },
     "problem:214": {
       "kind": "problem",
