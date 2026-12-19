@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:48:05.328Z",
+  "generated_at": "2026-12-19T08:02:47.730Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -792,6 +792,63 @@
       "last_pushed_at": "2026-12-18T05:34:23.437Z",
       "language": "python",
       "lines": 32
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-19T07:13:45.084Z",
+      "last_pushed_at": "2026-12-19T07:13:45.084Z"
+    },
+    "math:21": {
+      "kind": "math",
+      "id": "21",
+      "title": "Common Distributions I: Bernoulli, Binomial, Uniform",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/21",
+      "path": "math/0021-common-distributions-i-bernoulli-binomial-uniform",
+      "first_solved_at": "2026-12-19T07:17:17.245Z",
+      "last_pushed_at": "2026-12-19T07:17:17.245Z"
+    },
+    "math:22": {
+      "kind": "math",
+      "id": "22",
+      "title": "Common Distributions II: Normal, Poisson, Exponential",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/22",
+      "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
+      "first_solved_at": "2026-12-19T07:18:47.965Z",
+      "last_pushed_at": "2026-12-19T07:18:47.965Z"
+    },
+    "math:4": {
+      "kind": "math",
+      "id": "4",
+      "title": "Backpropagation and the Chain Rule",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/4",
+      "path": "math/0004-backpropagation-and-the-chain-rule",
+      "first_solved_at": "2026-12-19T07:26:14.786Z",
+      "last_pushed_at": "2026-12-19T07:26:14.786Z"
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-12-19T07:57:48.625Z",
+      "last_pushed_at": "2026-12-19T07:57:48.625Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
